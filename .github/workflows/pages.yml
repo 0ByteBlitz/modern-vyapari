@@ -43,7 +43,7 @@ jobs:
           cp docs/images/home.png docs/images/plans.png docs/images/research.png _site/docs/images/
           cp src/renderer/assets/logo.svg _site/src/renderer/assets/logo.svg
       - name: Upload website artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - name: Publish website
