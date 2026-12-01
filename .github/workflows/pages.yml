@@ -33,7 +33,7 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v7
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Prepare website files
         run: |
           mkdir -p _site/docs/images _site/src/renderer/assets
